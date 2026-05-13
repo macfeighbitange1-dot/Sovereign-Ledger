@@ -70,4 +70,4 @@ gem "mistral-ai", "~> 1.2"
 
 gem "redcarpet", "~> 3.6"
 
-gem "rails_event_store", "~> 2.18"
+gem "rails_event_store", "~> 2.19"
